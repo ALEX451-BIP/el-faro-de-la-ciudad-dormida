@@ -1,0 +1,29 @@
+{
+  "title": "El faro de la ciudad dormida",
+  "subtitle": "Una novela original en 5 partes",
+  "author": "YARVIS · SISTEMAS BOTERO",
+  "language": "es-AR",
+  "original": true,
+  "parts": 5,
+  "combined": "El_faro_de_la_ciudad_dormida_Completa.mp4",
+  "part_files": [
+    "Parte_01.mp4",
+    "Parte_02.mp4",
+    "Parte_03.mp4",
+    "Parte_04.mp4",
+    "Parte_05.mp4"
+  ],
+  "durations": [
+    46.64,
+    50.56,
+    51.0,
+    49.24,
+    44.72
+  ],
+  "total_duration": 242.202656,
+  "format": "MP4 H.264 + AAC 1920x1080",
+  "subtitles": "SUBTITULOS_ESPAÑOL.srt",
+  "voice": "es-AR-TomasNeural",
+  "rate": "-5%",
+  "scene_art": "original generated scenes; external AI image requests failed, replaced with original PIL illustrations"
+}
